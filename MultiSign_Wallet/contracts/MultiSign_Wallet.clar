@@ -577,7 +577,6 @@
 )
 
 ;; Emergency Functions
-
 (define-public (emergency-stop)
   ;; Can only be called by majority of owners
   (let ((required-votes (/ (+ (var-get owner-count) u1) u2))) ;; Majority
