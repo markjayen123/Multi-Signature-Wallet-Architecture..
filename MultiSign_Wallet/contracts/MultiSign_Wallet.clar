@@ -303,7 +303,6 @@
     )
   )
 )
-
 (define-public (revoke-confirmation (tx-id uint))
   (let (
     (sender tx-sender)
