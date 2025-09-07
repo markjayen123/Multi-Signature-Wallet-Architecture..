@@ -547,7 +547,6 @@
     )
   )
 )
-
 (define-public (set-daily-limit (new-limit uint))
   (let (
     (tx-id (var-get transaction-count))
