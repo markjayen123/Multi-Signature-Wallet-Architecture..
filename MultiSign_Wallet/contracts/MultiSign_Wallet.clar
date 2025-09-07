@@ -439,7 +439,6 @@
     )
   )
 )
-
 (define-public (execute-owner-change (change-id uint))
   (let (
     (change-data (unwrap! (map-get? pending-owner-changes change-id) ERR-TRANSACTION-NOT-FOUND))
