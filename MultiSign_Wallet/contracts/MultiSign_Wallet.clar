@@ -351,7 +351,6 @@
     )
   )
 )
-
 ;; Owner Management Functions
 
 (define-public (propose-add-owner (new-owner principal))
