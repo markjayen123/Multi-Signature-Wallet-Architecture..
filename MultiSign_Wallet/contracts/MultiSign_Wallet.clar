@@ -233,7 +233,6 @@
     start ;; Always return the start parameter (uint)
   )
 )
-
 ;; Public functions - Transaction Management
 
 (define-public (submit-transaction 
