@@ -506,7 +506,6 @@
     (ok true)
   )
 )
-
 ;; Configuration Functions
 
 (define-public (change-requirement (new-requirement uint))
