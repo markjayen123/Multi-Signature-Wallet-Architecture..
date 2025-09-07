@@ -586,7 +586,6 @@
     (ok true)
   )
 )
-
 ;; Utility Functions
 
 (define-public (deposit)
